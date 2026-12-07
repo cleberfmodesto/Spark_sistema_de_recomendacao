@@ -2,8 +2,11 @@ ipykernel
 matplotlib
 numpy
 plotly
+psutil
 pyarrow
 pyspark==4.1.4
 scikit-image
 scipy
 spotipy
+pandas
+nbformat
